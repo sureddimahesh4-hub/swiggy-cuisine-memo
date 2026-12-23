@@ -1,0 +1,151 @@
+restaurant_id,restaurant_name,city_code,city,cuisine,price_for_two,orders_30d
+DEL-001,Udupi Tiffin,DEL,Delhi,South Indian,230,597
+BLR-001,Toasty Burger Joint,BLR,Bengaluru,Burger,INR 200,870
+DEL-002,Dragon Wok,DEL,,chineese,350,344
+DEL-003,Punjabi Court,DEL,Delhi,North Indian,INR 580,319
+BLR-002,Crust Pizzeria,BLR,Bengaluru,Piza,1050,584
+CHE-001,Madras Tiffin,CHE,Chennai,SOUTH INDIAN,540,463
+DEL-004,Green Bowl,DEL,Delhi,Healthy Food,450,111
+DEL-005,Lotus Wok,DEL,Delhi,Chinese Food,510,599
+CHE-002,Nizami Dum House,CHE,Chennai,Biriyani,420,669
+HYD-003,Szechuan Wok,HYD,Hyderabad,Chinese,370,430
+CHE-003,Mithai Sweets,CHE,Chennai,Deserts,540,
+MUM-001,Jade Wok,MUM,Mumbai,Chineese,470,379
+PUN-001,Slice Pizzeria,PUN,Pune,Pizza,360,521
+MUM-002,Royal Court,MUM,Mumbai,North-Indian,550,355
+DEL-006,Coastal Tiffin,DEL,Delhi,S. Indian,260,445
+MUM-003,Bamboo Wok,MUM,Mumbai,Chinese,INR 470,284
+HYD-001,Fresh Bowl,HYD,Hyderabad,Healthy Food,400,99
+MUM-004,Oven Pizzeria,MUM,Mumbai,Pizza,900,633
+BLR-010,Caramel Sweets,BLR,Bengaluru,Desserts,440,820
+HYD-002,Filter Tiffin,HYD,Hyderabad,South Indian,1300,331
+DEL-007,Malabar Tiffin,DEL,Delhi,South Indian,390,700
+PUN-002,Sugar Sweets,PUN,Pune,Deserts,420,886
+DEL-028,Amritsari Kitchen,DEL,,North Indian,1250,207
+BLR-003,Mysore Tiffin,BLR,Bengaluru,South Indian,180,687
+MUM-005,Dum Dum House,MUM,Mumbai,Biriyani,600,1072
+DEL-023,Cheesy Slice Co,DEL,Delhi,Pizza,INR 560,927
+MUM-006,Udupi Mess,MUM,Mumbai,S. Indian,260,664
+PUN-003,Tandoori Court,PUN,Pune,North Indian,240,344
+MUM-007,Awadhi Dum House,MUM,Mumbai,Biriyani,420,843
+CHE-004,Stack Burger Joint,CHE,Chennai,BURGERS,180,341
+BLR-004,Lucknowi Dum House,BLR,Bengaluru,BRIYANI,240,1087
+MUM-008,Hyderabadi Dum House,MUM,Mumbai,Briyani,1000,700
+HYD-003,Szechuan Wok,HYD,Hyderabad,Chinese,370,430
+HYD-004,Madras Mess,HYD,Hyderabad,South Indian,230,564
+MUM-009,Amritsari Court,MUM,Mumbai,North-Indian,370,498
+CHE-005,Coastal Mess,CHE,Chennai,South Indian,580,402
+PUN-004,Napoli Pizzeria,PUN,Pune,Pizza,580,583
+CHE-006,Delhi Court,CHE,Chennai,NTH INDIAN,520,420
+PUN-005,Smash Burger Joint,PUN,Pune,Burgers,540,348
+HYD-005,Wok This Wok,HYD,Hyderabad,Chinese,INR 160,269
+DEL-008,Mughlai Court,DEL,Delhi,North Indian,1300,270
+HYD-006,Filter Mess,HYD,Hyderabad,South Indian,420,322
+HYD-007,Kebab Dum House,HYD,Hyderabad,Biriyani,1300,349
+BLR-022,Filter Dosa Hub,BLR,Bengaluru,South Indian,490,391
+DEL-009,Malabar Mess,DEL,Delhi,South Indian,200,568
+MUM-010,Dragon Noodle Bar,MUM,Mumbai,Chinese,INR 600,5870
+HYD-008,Fit Bowl,HYD,Hyderabad,HEALTHY FOOD,400,146
+MUM-011,Cocoa Sweets,MUM,Mumbai,Deserts,210,859
+CHE-007,Clean Bowl,CHE,Chennai,Healthy Food,299,148
+BLR-005,Nizami Handi,BLR,Bengaluru,Biryani,290,825
+DEL-010,Sprout Bowl,DEL,,Health Food,900,74
+BLR-006,Velvet Sweets,BLR,Bengaluru,DESSERTS,1300,672
+CHE-008,Leaf Bowl,CHE,Chennai,healthy food,850,81
+HYD-009,Punjabi Darbar,HYD,Hyderabad,North Indian,330,251
+MUM-012,Honey Sweets,MUM,Mumbai,Dessert,1250,656
+DEL-011,Mysore Mess,DEL,Delhi,S. Indian,210,482
+BLR-007,Udupi Dosa Hub,BLR,Bengaluru,South Indian,250,741
+PUN-008,Lucknowi Handi,PUN,,Biryani,460,516
+DEL-012,Lotus Noodle Bar,DEL,Delhi,Chinese,INR 500,329
+PUN-006,Royal Darbar,PUN,Pune,North Indian,470,348
+HYD-010,Dum Handi,HYD,Hyderabad,Briyani,500,1115
+HYD-011,Tandoori Darbar,HYD,Hyderabad,North Indian,550,515
+BLR-008,Awadhi Handi,BLR,Bengaluru,Briyani,INR 470,834
+PUN-007,Amritsari Darbar,PUN,Pune,North Indian,370,6120
+MUM-013,Delhi Darbar,MUM,Mumbai,North-Indian,1050,376
+PUN-008,Lucknowi Handi,PUN,,Biryani,460,516
+BLR-009,Green Greens,BLR,Bengaluru,Healthy Food,450,117
+DEL-013,Hyderabadi Handi,DEL,,BIRYANI,300,580
+DEL-009,Malabar Mess,DEL,Delhi,South Indian,200,568
+MUM-014,Madras Dosa Hub,MUM,Mumbai,S. Indian,850,421
+HYD-012,Patty Burger Joint,HYD,Hyderabad,Burger,180,357
+BLR-010,Caramel Sweets,BLR,Bengaluru,Desserts,440,820
+DEL-014,Fresh Greens,DEL,Delhi,HEALTHY FOOD,410,912
+CHE-009,Mughlai Darbar,CHE,Chennai,North Indian,320,486
+DEL-015,Jade Noodle Bar,DEL,Delhi,Chineese,480,291
+PUN-009,Cheesy Pizzeria,PUN,Pune,Pizza,350,494
+BLR-011,Stone Pizzeria,BLR,Bengaluru,PIZZA,INR 300,568
+MUM-015,Punjabi Tadka,MUM,Mumbai,North-Indian,190,452
+MUM-016,Bamboo Noodle Bar,MUM,Mumbai,Chinese,340,288
+MUM-017,Fit Greens,MUM,Mumbai,Healthy Food,1100,751
+BLR-012,Clean Greens,BLR,,Healthy Food,480,1049
+BLR-013,Crust Slice Co,BLR,Bengaluru,Pizza,1100,412
+BLR-014,Royal Tadka,BLR,Bengaluru,North Indian,150,590
+PUN-010,Szechuan Noodle Bar,PUN,Pune,Chineese,240,296
+CHE-010,Coastal Dosa Hub,CHE,Chennai,South Indian,310,568
+PUN-011,Double Burger Joint,PUN,Pune,Burgrs,270,522
+CHE-011,Kebab Handi,CHE,Chennai,Biryani,320,526
+DEL-016,Tandoori Tadka,DEL,Delhi,North Indian,310,415
+BLR-015,Crispy Burger Joint,BLR,,BURGERS,570,398
+MUM-018,Nizami Biryani Co,MUM,Mumbai,Biryani,800,670
+DEL-017,Sprout Greens,DEL,Delhi,Healthy Food,INR 750,653
+BLR-016,Amritsari Tadka,BLR,Bengaluru,North Indian,490,506
+DEL-006,Coastal Tiffin,DEL,Delhi,S. Indian,260,445
+DEL-018,Toasty Grill,DEL,Delhi,Burgers,INR 490,447
+CHE-016,Dragon Express,CHE,Chennai,Chinese,460,426
+MUM-019,Delhi Tadka,MUM,Mumbai,North Indian,1200,328
+HYD-013,Mithai Bake Lab,HYD,Hyderabad,Desserts,599,354
+DEL-019,Wok This Noodle Bar,DEL,Delhi,Chinese,370,237
+BLR-017,Mughlai Tadka,BLR,Bengaluru,North Indian,650,599
+CHE-012,Dragon Garden,CHE,Chennai,Chinese,500,244
+MUM-020,Leaf Greens,MUM,Mumbai,Healthy,1250,971
+PUN-012,Punjabi Rasoi,PUN,Pune,North Indian,400,525
+HYD-014,Royal Rasoi,HYD,Hyderabad,North Indian,360,461
+DEL-020,Stack Grill,DEL,Delhi,Burger,220,381
+BLR-018,Sugar Bake Lab,BLR,Bengaluru,Deserts,530,744
+DEL-021,Lotus Garden,DEL,Delhi,Chinese,INR 290,325
+BLR-019,Jade Garden,BLR,Bengaluru,Chineese,250,649
+HYD-015,Slice Slice Co,HYD,Hyderabad,piza,330,421
+CHE-013,Oven Slice Co,CHE,Chennai,Piza,420,718
+PUN-013,Smash Grill,PUN,Pune,Burgers,370,299
+BLR-020,Green Fuel,BLR,Bengaluru,Health Food,1250,710
+CHE-014,Tandoori Rasoi,CHE,Chennai,North Indian,580,477
+DEL-022,Bamboo Garden,DEL,Delhi,Chineese,210,391
+BLR-021,Dum Biryani Co,BLR,Bengaluru,Biryani,550,927
+BLR-022,Filter Dosa Hub,BLR,Bengaluru,South Indian,490,391
+HYD-016,Amritsari Rasoi,HYD,Hyderabad,North Indian,180,526
+CHE-015,Cocoa Bake Lab,CHE,Chennai,desserts,230,617
+HYD-017,Malabar Dosa Hub,HYD,Hyderabad,South Indian,170,548
+PUN-014,Fresh Fuel,PUN,Pune,Healthy Food,1100,683
+MUM-021,Napoli Slice Co,MUM,Mumbai,Pizza,360,
+DEL-023,Cheesy Slice Co,DEL,Delhi,Pizza,INR 560,927
+HYD-018,Mysore Dosa Hub,HYD,Hyderabad,South Indian,440,520
+BLR-023,Patty Grill,BLR,Bengaluru,Burger,210,656
+MUM-022,Stone Slice Co,MUM,Mumbai,Pizzas,1050,557
+PUN-015,Szechuan Garden,PUN,,chinese,280,
+BLR-024,Fit Fuel,BLR,Bengaluru,Healthy,320,982
+DEL-024,Wok This Garden,DEL,Delhi,Chinese,INR 950,
+MUM-023,Delhi Rasoi,MUM,Mumbai,North-Indian,530,569
+MUM-024,Double Grill,MUM,,Burgers,280,464
+HYD-019,Crust Oven,HYD,Hyderabad,Pizza,160,373
+HYD-020,Udupi Kitchen,HYD,Hyderabad,South-Indian,170,343
+MUM-025,Slice Oven,MUM,Mumbai,Piza,500,674
+BLR-025,Crispy Grill,BLR,Bengaluru,Burgrs,240,374
+CHE-016,Dragon Express,CHE,Chennai,Chinese,460,426
+DEL-025,Awadhi Biryani Co,DEL,Delhi,Biryani,520,647
+BLR-026,Clean Fuel,BLR,Bengaluru,Healthy Food,900,751
+DEL-026,Lotus Express,DEL,Delhi,Chinese,170,558
+CHE-017,Mughlai Rasoi,CHE,Chennai,North Indian,1100,272
+PUN-016,Punjabi Kitchen,PUN,Pune,North Indian,INR 520,333
+DEL-027,Sprout Fuel,DEL,Delhi,healthy food,330,776
+PUN-017,Toasty Bun Co,PUN,,Burgers,580,
+BLR-027,Leaf Fuel,BLR,Bengaluru,Healthy,1200,
+MUM-026,Jade Express,MUM,Mumbai,Chinese,150,646
+CHE-018,Royal Kitchen,CHE,Chennai,North Indian,260,462
+BLR-028,Tandoori Kitchen,BLR,Bengaluru,North Indian,490,598
+DEL-028,Amritsari Kitchen,DEL,,North Indian,1250,207
+MUM-027,Delhi Kitchen,MUM,Mumbai,n. indian,1200,6120
+BLR-029,Velvet Bake Lab,BLR,,Desserts,200,577
+MUM-028,Stack Bun Co,MUM,Mumbai,Burgers,240,404
+BLR-030,Mughlai Kitchen,BLR,Bengaluru,North Indian,280,367
